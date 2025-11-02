@@ -1,0 +1,9 @@
+menu "Energy Tracing"
+
+    config ENERGY_TRACING
+        boolean "Apply Energy Tracing"
+        default false
+        help
+            Insert tracing hooks in tasks.c
+
+endmenu
